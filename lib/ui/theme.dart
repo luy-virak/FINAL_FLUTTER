@@ -10,4 +10,6 @@ class AppTexts {
 class AppColors {
 
   static Color main = const Color.fromARGB(255, 65, 205, 240);
+  static Color secondary = const Color.fromARGB(255, 255, 255, 255);
+  static Color column = const Color.fromARGB(255, 209, 208, 207);
 }
